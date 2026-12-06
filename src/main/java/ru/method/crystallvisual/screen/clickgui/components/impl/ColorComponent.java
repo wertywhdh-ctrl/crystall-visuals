@@ -106,10 +106,11 @@ extends Component {
         } else {
             float f5 = FontRenderer.REGULAR.width(string, PitchDarkTheme.SETTING_SIZE);
             f2 = this.getMarqueeOffset(f5, f4, this.hovering);
+            final float marqueeOffset = f2; // Create a final copy for lambda
             RenderUtil.scissored(class_3322, f3, this.y, f4, this.height, () -> {
-                FontRenderer.REGULAR.draw(class_3322.method_51448(), string, f3 - f2, this.y + 5.0f, PitchDarkTheme.SETTING_SIZE, PitchDarkTheme.TEXT_ACTIVE);
-                if (f2 > 0.0f && f5 > f4) {
-                    FontRenderer.REGULAR.draw(class_3322.method_51448(), string, f3 - f2 + f5 + 12.0f, this.y + 5.0f, PitchDarkTheme.SETTING_SIZE, PitchDarkTheme.TEXT_ACTIVE);
+                FontRenderer.REGULAR.draw(class_3322.method_51448(), string, f3 - marqueeOffset, this.y + 5.0f, PitchDarkTheme.SETTING_SIZE, PitchDarkTheme.TEXT_ACTIVE);
+                if (marqueeOffset > 0.0f && f5 > f4) {
+                    FontRenderer.REGULAR.draw(class_3322.method_51448(), string, f3 - marqueeOffset + f5 + 12.0f, this.y + 5.0f, PitchDarkTheme.SETTING_SIZE, PitchDarkTheme.TEXT_ACTIVE);
                 }
             });
         }
