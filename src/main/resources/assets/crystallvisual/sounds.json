@@ -1,0 +1,173 @@
+{
+    "enable": {
+        "category": "master",
+        "sounds": [
+            "crystallvisual:enable"
+        ]
+    },
+    "disable": {
+        "category": "master",
+        "sounds": [
+            "crystallvisual:disable"
+        ]
+    },
+    "critical": {
+        "category": "master",
+        "sounds": [
+            "crystallvisual:critical"
+        ]
+    },
+    "clickgui_open": {
+        "category": "master",
+        "sounds": [
+            "crystallvisual:clickgui_open"
+        ]
+    },
+    "bell": {
+        "category": "master",
+        "sounds": [
+            "crystallvisual:bell"
+        ]
+    },
+    "crime": {
+        "category": "master",
+        "sounds": [
+            "crystallvisual:crime"
+        ]
+    },
+    "nya": {
+        "category": "master",
+        "sounds": [
+            "crystallvisual:nya"
+        ]
+    },
+    "uwu": {
+        "category": "master",
+        "sounds": [
+            "crystallvisual:uwu"
+        ]
+    },
+    "hellodragons": {
+        "category": "master",
+        "sounds": [
+            "crystallvisual:hellodragons"
+        ]
+    },
+    "krithealth_lechisy": {
+        "category": "master",
+        "sounds": [
+            "crystallvisual:krithealth_lechisy"
+        ]
+    },
+    "molodec_ubil": {
+        "category": "master",
+        "sounds": [
+            "crystallvisual:molodec_ubil"
+        ]
+    },
+    "unichtozjen": {
+        "category": "master",
+        "sounds": [
+            "crystallvisual:unichtozjen"
+        ]
+    },
+    "zapen": {
+        "category": "master",
+        "sounds": [
+            "crystallvisual:zapen"
+        ]
+    },
+    "vcheli": {
+        "category": "master",
+        "sounds": [
+            "crystallvisual:vcheli"
+        ]
+    },
+    "respawn": {
+        "category": "master",
+        "sounds": [
+            "crystallvisual:respawn"
+        ]
+    },
+    "next_raz_povezyo": {
+        "category": "master",
+        "sounds": [
+            "crystallvisual:next_raz_povezyo"
+        ]
+    },
+    "snes_totema": {
+        "category": "master",
+        "sounds": [
+            "crystallvisual:snes_totema"
+        ]
+    },
+    "multikill": {
+        "category": "master",
+        "sounds": [
+            "crystallvisual:multikill"
+        ]
+    },
+    "neostonovim": {
+        "category": "master",
+        "sounds": [
+            "crystallvisual:neostonovim"
+        ]
+    },
+    "dabkill": {
+        "category": "master",
+        "sounds": [
+            "crystallvisual:dabkill"
+        ]
+    },
+    "mainmenu/track": {
+        "category": "master",
+        "sounds": [
+            {
+                "name": "crystallvisual:mainmenu/evilshit",
+                "stream": true
+            }
+        ]
+    },
+    "cosmetic/itachi": {
+        "category": "master",
+        "sounds": [
+            "crystallvisual:cosmetic/sounds/itachi"
+        ]
+    },
+    "cosmetic/naruto_shadow_clones": {
+        "category": "master",
+        "sounds": [
+            "crystallvisual:cosmetic/sounds/naruto_shadow_clones"
+        ]
+    },
+    "dota_double_kill": {
+        "category": "master",
+        "sounds": [
+            "crystallvisual:dota_double_kill"
+        ]
+    },
+    "dota_triple_kill": {
+        "category": "master",
+        "sounds": [
+            "crystallvisual:dota_triple_kill"
+        ]
+    },
+    "dota_mega_kill": {
+        "category": "master",
+        "sounds": [
+            "crystallvisual:dota_mega_kill"
+        ]
+    },
+    "dota_monster_kill": {
+        "category": "master",
+        "sounds": [
+            "crystallvisual:dota_monster_kill"
+        ]
+    },
+    "dota_rampage": {
+        "category": "master",
+        "sounds": [
+            "crystallvisual:dota_rampage"
+        ]
+    }
+}
