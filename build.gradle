@@ -32,7 +32,6 @@ dependencies {
     compileOnly 'org.jetbrains.kotlinx:kotlinx-serialization-core:1.7.3'
 
     implementation 'meteordevelopment:orbit:0.2.3'
-    include 'meteordevelopment:orbit:0.2.3'
 
     implementation 'org.jetbrains.skija:skija-windows:0.93.6'
     include 'org.jetbrains.skija:skija-windows:0.93.6'
