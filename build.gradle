@@ -1,60 +1,43 @@
-plugins {
-    id 'fabric-loom' version '1.15.5'
-    id 'idea'
-}
+24s
+Cannot remap drawTextWithShadow because it does not exist in any of the targets [net/minecraft/class_332]
+Cannot remap drawText because it does not exist in any of the targets [net/minecraft/class_332]
+Cannot remap drawText because it does not exist in any of the targets [net/minecraft/class_332]
+Cannot remap drawTextWithShadow because it does not exist in any of the targets [net/minecraft/class_332]
+Cannot remap drawText because it does not exist in any of the targets [net/minecraft/class_332]
+Cannot remap drawCenteredTextWithShadow because it does not exist in any of the targets [net/minecraft/class_332]
+Cannot remap drawCenteredTextWithShadow because it does not exist in any of the targets [net/minecraft/class_332]
+Cannot remap drawCenteredTextWithShadow because it does not exist in any of the targets [net/minecraft/class_332]
+Cannot remap drawTextWithBackground because it does not exist in any of the targets [net/minecraft/class_332]
+Cannot remap boatEntityType because it does not exist in any of the targets [net/minecraft/class_1749] or their parents.
+Cannot remap uniqueOffset because it does not exist in any of the targets [net/minecraft/class_10039] or their parents.
+Cannot remap swingHand because it does not exist in any of the targets [net/minecraft/class_1309]
+Cannot remap equipmentModelLoader because it does not exist in any of the targets [net/minecraft/class_10197] or their parents.
+Cannot remap shadowRadius because it does not exist in any of the targets [net/minecraft/class_897] or their parents.
+Cannot remap shadowOpacity because it does not exist in any of the targets [net/minecraft/class_897] or their parents.
+> Task :remapJar FAILED
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run-1796577942219.json
 
-group = 'ru.method'
-version = '2.0'
+[Incubating] Problems report is available at: file:///home/runner/work/crystall-visuals/crystall-visuals/build/reports/problems/problems-report.html
 
-base {
-    archivesName = 'crystallvisual'
-}
 
-repositories {
-    mavenCentral()
-    maven { name = 'Fabric'; url = "https://" + "maven.fabricmc.net/" }
-    maven { name = 'meteor-maven'; url = "https://" + "maven.meteordev.org/releases" }
-    maven { name = 'meteor-maven-snapshots'; url = "https://" + "maven.meteordev.org/snapshots" }
-    maven { name = 'skija'; url = "https://" + "packages.jetbrains.team/maven/p/skija/maven" }
-    maven { url = "https://" + "jitpack.io" }
-}
+FAILURE: Build failed with an exception.
 
-dependencies {
-    minecraft "com.mojang:minecraft:1.21.4"
-    mappings loom.layered {}
-    modImplementation "net.fabricmc:fabric-loader:0.16.14"
-    modImplementation "net.fabricmc.fabric-api:fabric-api:0.119.4+1.21.4"
+* What went wrong:
+Execution failed for task ':remapJar' (registered by plugin 'fabric-loom').
+> A failure occurred while executing net.fabricmc.loom.task.RemapJarTask$RemapAction
+   > Failed to remap /home/runner/work/crystall-visuals/crystall-visuals/build/libs/crystallvisual-2.0.jar, java.lang.IllegalStateException: Cannot nest 2 jars at the same path: META-INF/jars/orbit-0.2.3.jar
 
-    compileOnly 'org.projectlombok:lombok:1.18.36'
-    annotationProcessor 'org.projectlombok:lombok:1.18.36'
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to get full insights from a Build Scan (powered by Develocity).
+> Get more help at https://help.gradle.org.
 
-    compileOnly 'com.github.hypfvieh:dbus-java-core:4.3.1'
-    compileOnly 'org.jetbrains.kotlinx:kotlinx-serialization-core:1.7.3'
+BUILD FAILED in 23s
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 10.
 
-    implementation 'meteordevelopment:orbit:0.2.3'
-    include 'meteordevelopment:orbit:0.2.3'
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
 
-    implementation 'org.jetbrains.skija:skija-windows:0.93.6'
-    include 'org.jetbrains.skija:skija-windows:0.93.6'
-}
-
-tasks.withType(AbstractArchiveTask).configureEach {
-    duplicatesStrategy = DuplicatesStrategy.EXCLUDE
-}
-
-tasks.withType(JavaCompile).configureEach {
-    options.encoding = 'UTF-8'
-    options.release = 21
-}
-
-java {
-    sourceCompatibility = JavaVersion.VERSION_21
-    targetCompatibility = JavaVersion.VERSION_21
-}
-
-idea {
-    module {
-        downloadSources = false
-        downloadJavadoc = false
-    }
-}
+For more on this, please refer to https://docs.gradle.org/9.9.3/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+5 actionable tasks: 4 executed, 1 from cache
+Error: Process completed with exit code 1.
