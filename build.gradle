@@ -12,7 +12,11 @@ base {
 
 repositories {
     mavenCentral()
-    maven { name = 'Fabric'; url = 'https://maven.fabricmc.net/' }
+    maven { name = 'Fabric'; url = 'https://fabricmc.net' }
+    maven { name = 'meteor-maven'; url = 'https://meteordev.org' }
+    maven { name = 'meteor-maven-snapshots'; url = 'https://meteordev.org' }
+    maven { url = 'https://jetbrains.space' }
+    maven { url = 'https://jetbrains.team' }
 }
 
 dependencies {
@@ -26,6 +30,9 @@ dependencies {
 
     compileOnly 'com.github.hypfvieh:dbus-java-core:4.3.1'
     compileOnly 'org.jetbrains.kotlinx:kotlinx-serialization-core:1.7.3'
+
+    compileOnly 'meteordevelopment:orbit:0.2.3'
+    compileOnly 'org.jetbrains.skija:skija-windows:0.93.6'
 
     compileOnly project.fileTree('src/main/resources/META-INF/jars') {
         include '*.jar'
