@@ -171,7 +171,7 @@ public final class VisualHud {
     }
 
     private static String[] watermarkParts(HudModel.Snapshot snapshot) {
-        return new String[]{"Crystall Visual", VisualHud.fit(snapshot.playerName(), 64, 7.5f), snapshot.fps() + " FPS", snapshot.ping()};
+        return new String[]{"Ten Visuals", VisualHud.fit(snapshot.playerName(), 64, 7.5f), snapshot.fps() + " FPS", snapshot.ping()};
     }
 
     private static int watermarkTextWidth(String string) {
