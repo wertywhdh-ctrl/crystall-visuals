@@ -220,22 +220,22 @@ public final class RenderUtil {
     private static List<float[]> perimeter(float x, float y, float w, float h, float r) {
         List<float[]> pts = new ArrayList<float[]>(ARC_SEGMENTS * 4 + 8);
         // Top-left arc (pi -> 3pi/2).
-        arc(pts, x + r, y + r, r, Math.PI, Math.PI * 1.5);
+        arc(pts, x + r, y + r, r, (float)Math.PI, (float)(Math.PI * 1.5));
         // Top edge.
         pts.add(new float[]{x + r, y});
         pts.add(new float[]{x + w - r, y});
         // Top-right arc (3pi/2 -> 2pi).
-        arc(pts, x + w - r, y + r, r, Math.PI * 1.5, Math.PI * 2.0);
+        arc(pts, x + w - r, y + r, r, (float)(Math.PI * 1.5), (float)(Math.PI * 2.0));
         // Right edge.
         pts.add(new float[]{x + w, y + r});
         pts.add(new float[]{x + w, y + h - r});
         // Bottom-right arc (0 -> pi/2).
-        arc(pts, x + w - r, y + h - r, r, 0.0, Math.PI * 0.5);
+        arc(pts, x + w - r, y + h - r, r, 0.0f, (float)(Math.PI * 0.5));
         // Bottom edge.
         pts.add(new float[]{x + w - r, y + h});
         pts.add(new float[]{x + r, y + h});
         // Bottom-left arc (pi/2 -> pi).
-        arc(pts, x + r, y + h - r, r, Math.PI * 0.5, Math.PI);
+        arc(pts, x + r, y + h - r, r, (float)(Math.PI * 0.5), (float)Math.PI);
         // Left edge.
         pts.add(new float[]{x, y + h - r});
         pts.add(new float[]{x, y + r});
